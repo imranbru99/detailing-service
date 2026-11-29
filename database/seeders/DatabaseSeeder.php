@@ -250,5 +250,7 @@ Staff: bay updates and appointment status."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
